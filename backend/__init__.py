@@ -1,0 +1,1 @@
+"""INTENSITY CLIPPER backend package."""
